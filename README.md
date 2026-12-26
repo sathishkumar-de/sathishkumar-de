@@ -16,9 +16,9 @@
 - Learn modern data platforms and cloud technologies.
 
 ### 📫 Connect With Me
-- **GitHub:** [@sathishkumar](https://github.com/sathishkumar-de)
-- **LinkedIn:** [Sathish G](www.linkedin.com/in/sathish-g-65b50b305)
-- **Email:** sathishthekid@gmail.com
+- **GitHub:** [@sathishkumar-de](https://github.com/sathishkumar-de)
+- **LinkedIn:** [Sathish G](https://www.linkedin.com/in/sathish-g-65b50b305/)
+- **Email:** sathish2310939@ssn.edu.in
 
 ---
 
